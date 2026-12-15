@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import {
-  ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, Asterisk, Bot,
+  ArrowDown, ArrowDownRight, ArrowUpRight, Asterisk, Bot,
   Check, Code2, Command, Github, Layers3, Menu, Workflow, X,
 } from "lucide-react";
 
